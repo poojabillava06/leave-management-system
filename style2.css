@@ -1,0 +1,6 @@
+.form-box { width: 360px; margin: 40px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.form-box input, .form-box select { width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box; }
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 15px; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+th { background: #2e7d32; color: white; }
+button.danger { background: #c62828; width: auto; padding: 6px 12px; }
